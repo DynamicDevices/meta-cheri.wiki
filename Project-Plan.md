@@ -14,5 +14,5 @@
 
 # Work Diary
 
-| Cameron | Alen | 
-| ------- | ---- |
+| Date | Work Item | Cameron Notes | Alen Notes | 
+| ------- | ------ | ------------- | ---------- |
