@@ -1,0 +1,18 @@
+
+# Plan Synopsis
+
+| Work Item | Allocated Time  | Start Time | Percentage Complete | 
+| --------- | --------------  | ---------- | ------------------- | 
+| Discovery         | 4 weeks | 12/09/22   | 0%                  | 
+| LLVM Integration  | 4 weeks | 03/10/22   | 0%                  | 
+| GCC Integration   | 4 weeks | 31/10/22   | 0%                  |
+| QEMU Integration  | 4 weeks | 28/11/22   | 0%                  |
+| Test Applications | 4 weeks | 26/12/22   | 0%                  |
+| Testing           | 2 weeks | 09/01/23   | 0%                  |
+| Documentation     | 2 weeks | 23/01/23   | 0%                  |
+
+
+# Work Diary
+
+| Cameron | Alen | 
+| ------- | ---- |
