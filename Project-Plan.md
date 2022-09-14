@@ -16,3 +16,5 @@
 
 | Date | Work Item | Cameron Notes | Alen Notes | 
 | ------- | ------ | ------------- | ---------- |
+| 13/09/2022 | Discovery | Unboxed ARM Morello board, following guide [here](https://ctsrd-cheri.github.io/cheribsd-getting-started/morello-console/index.html()).| ---------- |
+
