@@ -7,7 +7,7 @@
 | - Build CheriBSD (Morello)  |          |      ✔      |         100%            |
 | - Build CheriBSD (RISC-V) |         |      ✔      |          100%           |
 | - Build QEMU (Morello) |         |      ✔      |           100%          |
-| - Build QEMU (RISC-V) |         |            |            10%         |
+| - Build QEMU (RISC-V) |         |     ✔       |            100%         |
 | - Install CheriBSD on Morello hardware |         |      ✔      |         100%            |
 | - Run example tests (Morello) |         |      ✔      |         100%            |
 | - Run example tests (QEMU) |         |      ✔      |          100%           |
