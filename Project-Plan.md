@@ -4,6 +4,16 @@
 | Work Item | Allocated Time  | Start Time | Percentage Complete | 
 | --------- | --------------  | ---------- | ------------------- | 
 | Discovery         | 4 weeks | 12/09/22   | 0%                  | 
+| - Build CheriBSD (Morello)  |         |            |                     |
+| - Build CheriBSD (RISC-V) |         |            |                     |
+| - Build QEMU (Morello) |         |            |                     |
+| - Build QEMU (RISC-V) |         |            |                     |
+| - Install CheriBSD on Morello hardware |         |            |                     |
+| - Run example tests (Morello) |         |            |                     |
+| - Run example tests (QEMU) |         |            |                     |
+| - Learn about capabilities / purecap |         |            |                     |
+| - Refresh on Yocto MACHINE / DISTRO / architecture / toolchain |         |            |                     |
+| - Start mocking up Yocto support for CHERI |         |            |                     |
 | LLVM Integration  | 4 weeks | 03/10/22   | 0%                  | 
 | GCC Integration   | 4 weeks | 31/10/22   | 0%                  |
 | QEMU Integration  | 4 weeks | 28/11/22   | 0%                  |
