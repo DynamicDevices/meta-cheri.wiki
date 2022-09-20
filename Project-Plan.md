@@ -6,7 +6,7 @@
 | Discovery         | 4 weeks | 12/09/22   | 50%                  | 
 | - Build CheriBSD (Morello)  |          |      ✔      |         100%            |
 | - Build CheriBSD (RISC-V) |         |      ✔      |          100%           |
-| - Build QEMU (Morello) |         |            |           50%          |
+| - Build QEMU (Morello) |         |      ✔      |           100%          |
 | - Build QEMU (RISC-V) |         |            |            10%         |
 | - Install CheriBSD on Morello hardware |         |      ✔      |         100%            |
 | - Run example tests (Morello) |         |      ✔      |         100%            |
