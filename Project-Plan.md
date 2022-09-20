@@ -18,5 +18,4 @@
 | ------- | ------ | ------------- | ---------- |
 | 13/09/2022 | Discovery | Unboxed ARM Morello board - see [here](https://ctsrd-cheri.github.io/cheribsd-getting-started/morello-console/index.html()) | " " |
 | 13/09/2022 | Discovery | Installing & Setting up Cheri-BSD - see [here](https://ctsrd-cheri.github.io/cheribsd-getting-started/morello-install/index.html) | " " |
-| 20/09/2022 | Discovery |" " | "LLVM toolchain installation, testing and debugging some of the programs -see [here](https://ctsrd-cheri.github.io/cheribsd-getting-started/helloworld/index.html) 
-installed git on the morella board |
+| 20/09/2022 | Discovery |" " | "LLVM toolchain installation, testing and debugging some of the programs -see [here](https://ctsrd-cheri.github.io/cheribsd-getting-started/helloworld/index.html)  installed git on the morella board |
