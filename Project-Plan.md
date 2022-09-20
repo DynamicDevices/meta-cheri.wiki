@@ -15,11 +15,19 @@
 | - Refresh on Yocto MACHINE / DISTRO / architecture / toolchain |         |            |                     |
 | - Start mocking up Yocto support for CHERI |         |            |                     |
 | LLVM Integration  | 4 weeks | 03/10/22   | 0%                  | 
+| - Creation of new architecture / MACHINE target within meta-cheri layer |         |            |                     |
+| - Integration of LLVM into Yocto build toolchain |         |            |                     |
 | GCC Integration   | 4 weeks | 31/10/22   | 0%                  |
+| - Evaluation of how fully port of GCC can be integrated into Yocto  |         |            |                     |
+| - Integration of GCC into Yocto build toolchain |         |            |                     |
 | QEMU Integration  | 4 weeks | 28/11/22   | 0%                  |
+| - Integration of QEMU RISC-V into Yocto build toolchain |         |            |                     |
 | Test Applications | 4 weeks | 26/12/22   | 0%                  |
+| -  TBD |         |            |                     |
 | Testing           | 2 weeks | 09/01/23   | 0%                  |
+| -  TBD |         |            |                     |
 | Documentation     | 2 weeks | 23/01/23   | 0%                  |
+| -  TBD |         |            |                     |
 
 
 # Work Diary
