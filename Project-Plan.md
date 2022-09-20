@@ -3,7 +3,7 @@
 
 | Work Item | Allocated Time  | Start Time | Percentage Complete | 
 | --------- | --------------  | ---------- | ------------------- | 
-| Discovery         | 4 weeks | 12/09/22   | 50%                  | 
+| Discovery         | 4 weeks | 12/09/22   | 68%                  | 
 | - Build CheriBSD (Morello)  |          |      ✔      |         100%            |
 | - Build CheriBSD (RISC-V) |         |      ✔      |          100%           |
 | - Build QEMU (Morello) |         |      ✔      |           100%          |
