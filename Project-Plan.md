@@ -45,3 +45,4 @@
 | 20/09/2022 | Discovery |" " | "build QEMU (RISC-V)" see [here](https://ctsrd-cheri.github.io/cheribsd-getting-started/building/index.html)
 | 21/09/2022 | Discovery | Gathering & Categorising resources related to the project in 'Resources' wiki page | " "
 | 21/09/2022 | Discovery | Researching into Linux/Android & how to get it up and running on Morello hardware | " "
+| 21/09/2022 | Discovery | Preparations for building Android for Morello | " "
