@@ -10,12 +10,15 @@
 - [ARM Morello Documentation](https://developer.arm.com/documentation/den0132/latest)
 - [Morello Repo](https://git.morello-project.org/morello)
 - [Morello Hardware Guide](https://developer.arm.com/documentation/den0132/0100/Setting-up-the-Morello-Hardware-Development-Platform?lang=en)
+- [Full User Guide](https://git.morello-project.org/morello/docs/-/blob/morello/release-1.3/user-guide.rst#id13)
 
 ## CheriBSD
 - [Getting Started](https://ctsrd-cheri.github.io/cheribsd-getting-started/)
+- [CheriBSD Download](https://www.cheribsd.org/)
 
 ## Linux/Android Support
 - ![Morello Software Stack Diagram](https://www.morello-project.org/assets/images/content/Morello_Software_Stacks_Diagram_ST2_V2.png)
 
 ## Yocto
 - [BSP Development](https://docs.yoctoproject.org/bsp-guide/bsp.html)
+- [Custom Layer & Machine Creation](https://www.youtube.com/watch?v=Gc4_g6uxUQo)
