@@ -43,3 +43,5 @@
 | 20/09/2022 | Discovery |" " | "installed git on the morella board for compile and run some RISC-v or cherri RISC-V programs and done sucessfully see [here](https://ctsrd-cheri.github.io/cheri-exercises/exercises/compile-and-run/index.html)"|
 | 20/09/2022 | Discovery |" " | "build QEMU (morello)" see [here](https://ctsrd-cheri.github.io/cheribsd-getting-started/building/index.html)
 | 20/09/2022 | Discovery |" " | "build QEMU (RISC-V)" see [here](https://ctsrd-cheri.github.io/cheribsd-getting-started/building/index.html)
+| 21/09/2022 | Discovery |" " | 
+| 21/09/2022 | Discovery |" " | 
