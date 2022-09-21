@@ -4,6 +4,7 @@
 - [Getting Started](https://github.com/CDECatapult/dsbd-getting-started)
 - [DSbD Slack](cheri-cpu.slack.com/)
 - [Information about the scheme](https://www.cl.cam.ac.uk/research/security/ctsrd/cheri/dsbd.html)
+- [Further Reading](https://www.dsbd.tech/technical-resources/documentation/)
 
 ## Morello
 - [ARM Morello Documentation](https://developer.arm.com/documentation/den0132/latest)
