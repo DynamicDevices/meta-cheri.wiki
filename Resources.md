@@ -15,7 +15,7 @@
 - [Getting Started](https://ctsrd-cheri.github.io/cheribsd-getting-started/)
 
 ## Linux/Android Support
--
+- ![Morello Software Stack Diagram](https://www.morello-project.org/assets/images/content/Morello_Software_Stacks_Diagram_ST2_V2.png)
 
 ## Yocto
 - [BSP Development](https://docs.yoctoproject.org/bsp-guide/bsp.html)
