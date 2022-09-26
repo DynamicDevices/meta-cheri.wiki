@@ -46,3 +46,4 @@
 | 21/09/2022 | Discovery | Gathering & Categorising resources related to the project in 'Resources' wiki page | " "
 | 21/09/2022 | Discovery | Researching into Linux/Android & how to get it up and running on Morello hardware | " "
 | 21/09/2022 | Discovery | Preparations for building Android for Morello | " "
+| 26/09/2022 | Discovery | " " | "syncing the source code to fetch the software stack sources. " see [here](https://git.morello-project.org/morello/docs/-/blob/morello/release-1.3/user-guide.rst)|
