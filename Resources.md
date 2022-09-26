@@ -22,3 +22,4 @@
 ## Yocto
 - [BSP Development](https://docs.yoctoproject.org/bsp-guide/bsp.html)
 - [Custom Layer & Machine Creation](https://www.youtube.com/watch?v=Gc4_g6uxUQo)
+- [Board Support Package Stack with Poky distribution, Steps for baking Images](https://git.morello-project.org/morello/docs/-/blob/da0198115d5b11bc14a2b3b84b80e0057b174924/user-guide.rst)
