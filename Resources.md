@@ -11,6 +11,7 @@
 - [Morello Repo](https://git.morello-project.org/morello)
 - [Morello Hardware Guide](https://developer.arm.com/documentation/den0132/0100/Setting-up-the-Morello-Hardware-Development-Platform?lang=en)
 - [Full User Guide](https://git.morello-project.org/morello/docs/-/blob/morello/release-1.3/user-guide.rst#id13)
+- [Morello Platform Model and Android stack walkthrough](https://www.morello-project.org/resources/morello-platform-model-and-android-stack-walkthrough/)
 
 ## CheriBSD
 - [Getting Started](https://ctsrd-cheri.github.io/cheribsd-getting-started/)
