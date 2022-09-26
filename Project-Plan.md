@@ -48,3 +48,4 @@
 | 21/09/2022 | Discovery | Preparations for building Android for Morello | " "
 | 26/09/2022 | Discovery | " " | "syncing the source code to fetch the software stack sources. " see [here](https://git.morello-project.org/morello/docs/-/blob/morello/release-1.3/user-guide.rst)|
 | 26/09/2022 | Discovery | " " | "building the software stacks" see [here](https://git.morello-project.org/morello/docs/-/blob/morello/release-1.3/user-guide.rst)|
+| 26/09/2022 | Discovery | " " | "Morello Platform Model and Android stack walkthrough. This video provides an overview of setting up a Morello Development environment for Android. It demonstrates: install of the Morello Platform model (FVP); clone and build of the software stack and execution of the binaries." see [here](https://www.morello-project.org/resources/morello-platform-model-and-android-stack-walkthrough/)|
