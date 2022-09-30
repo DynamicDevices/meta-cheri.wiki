@@ -53,4 +53,6 @@
 | 27/09/2022 | Discovery | " " | Installed all the required packages for building the bitbake and android system|
 | 27/09/2022 | Discovery | " " | Tried to build the Board Support Package Stack with Poky distribution but getting some errors while running "MACHINE=morello-fvp DISTRO=poky . ./conf/setup-environment-morello" |
 | 28/09/2022 | Discovery | Set up build environment on Ubuntu 18.04 Virtual Machine as had errors building on 22.04. Should be able to get Android built for Morello SoC, will also try for FVP (fixed virtual platform) | " " |
+| 30/09/2022 | Discovery | Some builds are failing with strange errors each time. I have tried building for fvp/SoC with the filesystem set to  android-nano See [here](https://git.morello-project.org/morello/docs/-/blob/morello/release-1.3/user-guide.rst#id11). I have also tried building with platform = SoC and filesystem = busybox however this errors out with "'stdio.h' file not found" tracing back to the test Morello purecap applications such as 'morello-helloworld.c'. Looking for information to fix this error.
+| " " |
 
