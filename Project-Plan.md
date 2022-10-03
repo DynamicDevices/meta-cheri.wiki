@@ -11,10 +11,9 @@
 | - Install CheriBSD on Morello hardware |         |      ✔      |         100%            |
 | - Run example tests (Morello) |         |      ✔      |         100%            |
 | - Run example tests (QEMU) |         |      ✔      |          100%           |
-| - Learn about capabilities / purecap |         |            |          5%           |
-| - Research on Linux/Android for Morello |         |            |          0%         |
+| - Learn about capabilities / purecap |         |            |          100%           |
+| - Research on Linux/Android for Morello |         |            |          100%         |
 | - Get Linux/Android installed on Morello hardware  |           |            |          0%           |
-| - Learn about capabilities / purecap  |           |         |       0%     |
 | - Refresh on Yocto MACHINE / DISTRO / architecture / toolchain |         |            |          0%           |
 | - Start mocking up Yocto support for CHERI |         |            |          0%           |      
 | LLVM Integration  | 4 weeks | 03/10/22   | 0%                  | 
