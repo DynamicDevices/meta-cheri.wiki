@@ -13,8 +13,9 @@
 | - Run example tests (QEMU) |         |      ✔      |          100%           |
 | - Learn about capabilities / purecap |         |    ✔        |          100%           |
 | - Research on Linux/Android for Morello |         |      ✔      |          100%         |
+| - Get Android building successfully  |           |            |          50%           |
 | - Get Linux/Android installed on Morello hardware  |           |            |          0%           |
-| - Refresh on Yocto MACHINE / DISTRO / architecture / toolchain |         |            |          0%           |
+| - Refresh on Yocto MACHINE / DISTRO / architecture / toolchain |         |            |          25%           |
 | - Start mocking up Yocto support for CHERI |         |            |          0%           |      
 | LLVM Integration  | 4 weeks | 03/10/22   | 0%                  | 
 | - Creation of new architecture / MACHINE target within meta-cheri layer |         |            |                     |
