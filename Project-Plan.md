@@ -13,8 +13,8 @@
 | - Run example tests (QEMU) |         |      ✔      |          100%           |
 | - Learn about capabilities / purecap |         |    ✔        |          100%           |
 | - Research on Linux/Android for Morello |         |      ✔      |          100%         |
-| - Get Morello BSP & BusyBox building  |           |            |          0%           |
-| - Get Android building successfully  |           |            |          50%           |
+| - Get Morello BSP & BusyBox building  |           |            |          20%           |
+| - Get Android building successfully  |           |            |          70%           |
 | - Get Linux/Android installed on Morello hardware  |           |            |          0%           |
 | - Refresh on Yocto MACHINE / DISTRO / architecture / toolchain |         |            |          25%           |
 | - Start mocking up Yocto support for CHERI |         |            |          0%           |      
@@ -57,3 +57,4 @@
 | 30/09/2022 | Discovery | Some builds are failing with strange errors each time. I have tried building for fvp/SoC with the filesystem set to  android-nano See [here](https://git.morello-project.org/morello/docs/-/blob/morello/release-1.3/user-guide.rst#id11). I have also tried building with platform = SoC and filesystem = busybox however this errors out with "'stdio.h' file not found" tracing back to the test Morello purecap applications such as 'morello-helloworld.c'. Looking for information to fix this error.| " " |
 | 04/10/2022 | Discovery | Working through [this](https://github.com/cap-tee/cheri-docs/blob/main/morello/AndroidOnMorello/BuildingMorelloAndroid/BuildingAndroidOnMorello.md) guide for downloading and building Android on Morello FVP. This has proved tough due to random errors. There is a problem with my 'bsp' folder not containing the right files/structure (it should have folders such as bitbake, conf etc...) I have asked in Cheri-CPU slack for help with this problem. | " " |
 | 05/10/2022 | Discovery | After getting a response on Slack, it seems there was an [update](https://git.morello-project.org/morello/manifest/-/commit/0845f5d33cfbe8606b696b8ba080e00764f3d0f3) of the build system which is unfortunate as there's lots of outdated documentation. Will continue with building Android for FVP using 'up-to-date' version. | " " |
+| 11/10/2022 | Discovery | Reverted to older build system which uses Yocto do get a good understanding of where progress was made. Forum post created to gather more information on where this was up to. Got the old build system up and running and successfully built a Morello FVP image. | " " |
