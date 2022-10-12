@@ -19,19 +19,19 @@
 | - Get Linux/Android installed on Morello hardware  |           |            |          0%           |
 | - Refresh on Yocto MACHINE / DISTRO / architecture / toolchain |         |            |          50%           |
 | - Start mocking up Yocto support for CHERI |         |            |          10%           |      
-| LLVM Integration  | 4 weeks | 03/10/22   | 0%                  | 
+| LLVM Integration  | 4 weeks | 10/10/22   | 0%                  | 
 | - Creation of new architecture / MACHINE target within meta-cheri layer |         |            |                     |
 | - Integration of LLVM into Yocto build toolchain |         |            |                     |
-| GCC Integration   | 4 weeks | 31/10/22   | 0%                  |
+| GCC Integration   | 4 weeks | 09/11/22   | 0%                  |
 | - Evaluation of how fully port of GCC can be integrated into Yocto  |         |            |                     |
 | - Integration of GCC into Yocto build toolchain |         |            |                     |
-| QEMU Integration  | 4 weeks | 28/11/22   | 0%                  |
+| QEMU Integration  | 4 weeks | 07/12/22   | 0%                  |
 | - Integration of QEMU RISC-V into Yocto build toolchain |         |            |                     |
-| Test Applications | 4 weeks | 26/12/22   | 0%                  |
+| Test Applications | 4 weeks | 04/01/23   | 0%                  |
 | -  TBD |         |            |                     |
-| Testing           | 2 weeks | 09/01/23   | 0%                  |
+| Testing           | 2 weeks | 01/02/23   | 0%                  |
 | -  TBD |         |            |                     |
-| Documentation     | 2 weeks | 23/01/23   | 0%                  |
+| Documentation     | 2 weeks | 15/02/23   | 0%                  |
 | -  TBD |         |            |                     |
 
 
