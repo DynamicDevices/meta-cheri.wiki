@@ -17,8 +17,8 @@
 | - Get Morello BSP & BusyBox building  |           |            |          20%           |
 | - Get Android building successfully  |           |            |          70%           |
 | - Get Linux/Android installed on Morello hardware  |           |            |          0%           |
-| - Refresh on Yocto MACHINE / DISTRO / architecture / toolchain |         |            |          25%           |
-| - Start mocking up Yocto support for CHERI |         |            |          0%           |      
+| - Refresh on Yocto MACHINE / DISTRO / architecture / toolchain |         |            |          50%           |
+| - Start mocking up Yocto support for CHERI |         |            |          10%           |      
 | LLVM Integration  | 4 weeks | 03/10/22   | 0%                  | 
 | - Creation of new architecture / MACHINE target within meta-cheri layer |         |            |                     |
 | - Integration of LLVM into Yocto build toolchain |         |            |                     |
