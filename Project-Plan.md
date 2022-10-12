@@ -13,18 +13,17 @@
 | - Run example tests (QEMU) |         |      ✔      |          100%           |
 | - Learn about capabilities / purecap |         |    ✔        |          100%           |
 | - Research on Linux/Android for Morello |         |      ✔      |          100%         |
+| - Get Android building successfully  |           |            |          70%           |
+| Update legacy Yocto Work         | 4 weeks | 10/10/22   | 70%                  | 
 | - Build Morello FVP using older Yocto stuff |         |      ✔      |          100%         |
 | - Get Morello BSP & BusyBox building  |           |            |          20%           |
-| - Get Android building successfully  |           |            |          70%           |
 | - Get Linux/Android installed on Morello hardware  |           |            |          0%           |
 | - Refresh on Yocto MACHINE / DISTRO / architecture / toolchain |         |            |          50%           |
 | - Start mocking up Yocto support for CHERI |         |            |          10%           |      
-| LLVM Integration  | 4 weeks | 10/10/22   | 0%                  | 
-| - Creation of new architecture / MACHINE target within meta-cheri layer |         |            |                     |
-| - Integration of LLVM into Yocto build toolchain |         |            |                     |
-| GCC Integration   | 4 weeks | 09/11/22   | 0%                  |
-| - Evaluation of how fully port of GCC can be integrated into Yocto  |         |            |                     |
+| LLVM/GCC Integration   | 4 weeks | 09/11/22   | 0%                  |
+| - Evaluation of how fully port of GCC/LLVM can be integrated into Yocto  |         |            |                     |
 | - Integration of GCC into Yocto build toolchain |         |            |                     |
+| - Integration of LLVM into Yocto build toolchain |         |            |                     |
 | QEMU Integration  | 4 weeks | 07/12/22   | 0%                  |
 | - Integration of QEMU RISC-V into Yocto build toolchain |         |            |                     |
 | Test Applications | 4 weeks | 04/01/23   | 0%                  |
