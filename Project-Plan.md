@@ -31,7 +31,7 @@
 | -  Determine useful Yocto recipe exemplars to support |         |            |                     |
 | -  Support NGINX web server |         |            |                     |
 | -  Support [TBD] |         |            |                     |
-|| Testing and Demonstration           | 2 weeks | 01/02/23   | 0%                  |
+| Testing and Demonstration |          | 2 weeks | 01/02/23   | 0%                  |
 | -  Demonstrate handling an expoit with NGINX |         |            |                     |
 | -  Demonstrate [TBD] |         |            |                     |
 | Documentation     | 2 weeks | 15/02/23   | 0%                  |
