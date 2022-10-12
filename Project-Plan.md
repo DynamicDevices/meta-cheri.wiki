@@ -46,6 +46,8 @@
 | -  Final write up of meta-cheri outputs achieved |         |            |                     |
 | -  Development of Presentation covering meta-cheri support |         |            |                     |
 
+* We are aiming at this point to have a `meta-cheri` layer we can submit for Yocto Project Accreditation.
+
 # Work Diary
 
 | Date | Work Item | Cameron Notes | Alen Notes | 
