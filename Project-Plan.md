@@ -33,7 +33,7 @@
 | -  Start building Wiki reference page to CHERI buildable recipes |         |            |                     |
 | -  Create "CHERI world" build test image for future CI use |         |            |                     |
 | -  More recipes supported [TBD] |         |            |                     |
-| CI Automation |          | 1 week | 01/02/23   | 0%                  |
+| CI Automation | 1 week | | 01/02/23   | 0%                  |
 | -  Add CI workflows for GitHub Actions |         |            |                     |
 | -  Run Yocto test framework in CI |         |            |                     |
 | Test Cases | 1 week | | 07/02/23   | 0%                  |
