@@ -26,12 +26,16 @@
 | - Integration of LLVM into Yocto build toolchain |         |            |                     |
 | QEMU Integration  | 4 weeks | 07/12/22   | 0%                  |
 | - Integration of QEMU RISC-V into Yocto build toolchain |         |            |                     |
-| Test Applications | 4 weeks | 04/01/23   | 0%                  |
-| -  TBD |         |            |                     |
-| Testing           | 2 weeks | 01/02/23   | 0%                  |
-| -  TBD |         |            |                     |
+| Yocto Recipe Support and Testing | 4 weeks | 04/01/23   | 0%                  |
+| -  Determine useful Yocto recipe exemplars to support |         |            |                     |
+| -  Support NGINX web server |         |            |                     |
+| -  Support [TBD] |         |            |                     |
+|| Testing and Demonstration           | 2 weeks | 01/02/23   | 0%                  |
+| -  Demonstrate handling an expoit with NGINX |         |            |                     |
+| -  Demonstrate [TBD] |         |            |                     |
 | Documentation     | 2 weeks | 15/02/23   | 0%                  |
-| -  TBD |         |            |                     |
+| -  Final write up of meta-cheri outputs achieved |         |            |                     |
+| -  Development of Presentation covering meta-cheri support |         |            |                     |
 
 
 # Work Diary
