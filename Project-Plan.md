@@ -33,13 +33,16 @@
 | -  Start building Wiki reference page to CHERI buildable recipes |         |            |                     |
 | -  Create "CHERI world" build test image for future CI use |         |            |                     |
 | -  More recipes supported [TBD] |         |            |                     |
-| Testing and CI Automation |          | 1 week | 01/02/23   | 0%                  |
+| CI Automation |          | 1 week | 01/02/23   | 0%                  |
 | -  Add CI workflows for GitHub Actions |         |            |                     |
 | -  Run Yocto test framework in CI |         |            |                     |
-| Demonstrations |          | 1 week | 07/02/23   | 0%                  |
+| Test Cases |          | 1 week | 07/02/23   | 0%                  |
+| -  Develop example Yocto test cases for CHERI enabled applications |         |            |                     |
+| -  Run Yocto test cases in CI |         |            |                     |
+| Demonstrations |          | 1 week | 14/02/23   | 0%                  |
 | -  Demonstrate handling an expoit with NGINX |         |            |                     |
 | -  Demonstrate [TBD] |         |            |                     |
-| Documentation     | 2 weeks | 15/02/23   | 0%                  |
+| Documentation     | 1 week | 21/02/23   | 0%                  |
 | -  Final write up of meta-cheri outputs achieved |         |            |                     |
 | -  Development of Presentation covering meta-cheri support |         |            |                     |
 
