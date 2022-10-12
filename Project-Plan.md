@@ -13,6 +13,7 @@
 | - Run example tests (QEMU) |         |      ✔      |          100%           |
 | - Learn about capabilities / purecap |         |    ✔        |          100%           |
 | - Research on Linux/Android for Morello |         |      ✔      |          100%         |
+| - Build Morello FVP using older Yocto stuff |         |      ✔      |          100%         |
 | - Get Morello BSP & BusyBox building  |           |            |          20%           |
 | - Get Android building successfully  |           |            |          70%           |
 | - Get Linux/Android installed on Morello hardware  |           |            |          0%           |
