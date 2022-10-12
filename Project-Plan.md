@@ -24,8 +24,9 @@
 | - Evaluation of how fully port of GCC/LLVM can be integrated into Yocto  |         |            |                     |
 | - Integration of GCC into Yocto build toolchain |         |            |                     |
 | - Integration of LLVM into Yocto build toolchain |         |            |                     |
-| QEMU Integration  | 4 weeks | 07/12/22   | 0%                  |
-| - Integration of QEMU RISC-V into Yocto build toolchain |         |            |                     |
+| Target support  | 4 weeks | 07/12/22   | 0%                  |
+| - Simulated target - integration of QEMU (ARM/RISC-V?) support into Yocto build toolchain |         |            |                     |
+| - Deployment onto Morello board |         |            |                     |
 | Yocto Recipe Support and Testing | 4 weeks | 04/01/23   | 0%                  |
 | -  Determine useful Yocto recipe exemplars to support |         |            |                     |
 | -  Support NGINX web server |         |            |                     |
