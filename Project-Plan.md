@@ -30,7 +30,8 @@
 | Yocto Recipe Support and Testing | 4 weeks | 04/01/23   | 0%                  |
 | -  Determine useful Yocto recipe exemplars to support |         |            |                     |
 | -  Support NGINX web server |         |            |                     |
-| -  Support [TBD] |         |            |                     |
+| -  Start building Wiki reference page to CHERI buildable recipes |         |            |                     |
+| -  More recipes supported [TBD] |         |            |                     |
 | Testing and Demonstration |          | 2 weeks | 01/02/23   | 0%                  |
 | -  Demonstrate handling an expoit with NGINX |         |            |                     |
 | -  Demonstrate [TBD] |         |            |                     |
