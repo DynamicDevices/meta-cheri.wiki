@@ -31,6 +31,7 @@
 | -  Determine useful Yocto recipe exemplars to support |         |            |                     |
 | -  Support NGINX web server |         |            |                     |
 | -  Start building Wiki reference page to CHERI buildable recipes |         |            |                     |
+| -  Create "CHERI world" build test image for future CI use |         |            |                     |
 | -  More recipes supported [TBD] |         |            |                     |
 | Testing and Demonstration |          | 2 weeks | 01/02/23   | 0%                  |
 | -  Demonstrate handling an expoit with NGINX |         |            |                     |
