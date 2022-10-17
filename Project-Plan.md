@@ -15,7 +15,8 @@
 | - Research on Linux/Android for Morello |         |      ✔      |          100%         |
 | - Get Android building successfully  |           |            |          70%           |
 | Update legacy Yocto Work         | 4 weeks | 10/10/22   | 70%                  | 
-| - Build Morello FVP using older Yocto stuff |         |      ✔      |          100%         |
+| - Build image for Morello FVP using older Yocto stuff |         |      ✔      |          100%         |
+| - Running image built from Yocto in Morello FVP  |           |      ✔      |          100%           |
 | - Get Morello BSP & BusyBox building  |           |            |          20%           |
 | - Get Linux/Android installed on Morello hardware  |           |            |          0%           |
 | - Refresh on Yocto MACHINE / DISTRO / architecture / toolchain |         |            |          50%           |
