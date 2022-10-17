@@ -48,6 +48,10 @@
 
 * We are aiming at this point to have a `meta-cheri` layer we can submit for "Yocto Project Compatible" Accreditation.
 
+# Stretch Goals
+
+- support remote development (including booting) on Morello board
+
 # Work Diary
 
 | Date | Work Item | Cameron Notes | Alen Notes | 
